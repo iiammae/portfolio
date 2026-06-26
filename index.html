@@ -1,0 +1,1803 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="en" style="">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Justine Mae Daga-ang | Portfolio</title>
+
+    <!-- SEO Metadata -->
+    <meta name="description"
+        content="Justine Mae Daga-ang — Software Developer specializing in Next.js, React, Node.js, and AI agentic development. Check out my projects, skills, and interactive developer shell.">
+    <meta name="keywords"
+        content="Justine Mae Daga-ang, Software Developer, Full Stack Developer, Taguig City, Next.js, React, Node.js, Spring Boot, Portfolio">
+    <meta name="author" content="Justine Mae Daga-ang">
+
+    <!-- Open Graph / Facebook / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://justinemae.vercel.app/">
+    <meta property="og:title" content="Justine Mae Daga-ang | Portfolio">
+    <meta property="og:description"
+        content="Software Developer specializing in Next.js, React, Node.js, and AI agentic development.">
+    <meta property="og:image" content="images/profilepic.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://justinemae.vercel.app/">
+    <meta property="twitter:title" content="Justine Mae Daga-ang | Portfolio">
+    <meta property="twitter:description"
+        content="Software Developer specializing in Next.js, React, Node.js, and AI agentic development.">
+    <meta property="twitter:image" content="images/profilepic.jpg">
+
+    <!-- Inline Favicon (Terminal symbol >_) -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;rect width=%22100%22 height=%22100%22 fill=%22black%22/&gt;&lt;text y=%2270%22 x=%2220%22 font-size=%2260%22 font-weight=%22bold%22 fill=%22%23c9f236%22 font-family=%22monospace%22&gt;&amp;gt;_&lt;/text&gt;&lt;/svg&gt;">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&amp;family=DM+Sans:wght@400;500;700&amp;family=JetBrains+Mono:wght@400;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@100..900&amp;family=JetBrains+Mono:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary": "#526600",
+                        "primary": "#000000",
+                        "secondary-fixed-dim": "#aed50d",
+                        "secondary-container": "#c9f236",
+                        "on-tertiary-fixed-variant": "#474747",
+                        "tertiary": "#000000",
+                        "surface": "#fcf9f8",
+                        "on-secondary-fixed-variant": "#3d4d00",
+                        "outline": "#7e7576",
+                        "on-background": "#1c1b1b",
+                        "on-error-container": "#93000a",
+                        "on-secondary-fixed": "#171e00",
+                        "surface-variant": "#e5e2e1",
+                        "inverse-on-surface": "#f3f0ef",
+                        "background": "#fcf9f8",
+                        "on-tertiary-container": "#848484",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#848484",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-fixed": "#1b1b1b",
+                        "primary-fixed": "#e2e2e2",
+                        "on-surface": "#1c1b1b",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed": "#e2e2e2",
+                        "inverse-primary": "#c6c6c6",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "error-container": "#ffdad6",
+                        "surface-container": "#f0eded",
+                        "tertiary-container": "#1b1b1b",
+                        "inverse-surface": "#313030",
+                        "surface-container-low": "#f6f3f2",
+                        "primary-container": "#1b1b1b",
+                        "tertiary-fixed-dim": "#c6c6c6",
+                        "on-surface-variant": "#4c4546",
+                        "surface-dim": "#dcd9d9",
+                        "surface-container-high": "#eae7e7",
+                        "on-primary-fixed-variant": "#474747",
+                        "surface-tint": "#5e5e5e",
+                        "secondary-fixed": "#c9f236",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e5e2e1",
+                        "outline-variant": "#cfc4c5",
+                        "on-secondary-container": "#576c00",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed": "#1b1b1b",
+                        "on-error": "#ffffff",
+                        "error": "#ba1a1a"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "0px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "rule-thin": "1px",
+                        "rule-thick": "4px",
+                        "margin-mobile": "20px",
+                        "base": "8px",
+                        "margin-desktop": "64px"
+                    },
+                    "fontFamily": {
+                        "meta-italic": ["Playfair Display"],
+                        "body-md": ["DM Sans"],
+                        "body-lg": ["DM Sans"],
+                        "headline-lg-mobile": ["Playfair Display"],
+                        "display-xl": ["Playfair Display"],
+                        "headline-lg": ["Playfair Display"],
+                        "display-lg": ["Playfair Display"],
+                        "label-mono": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "meta-italic": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "36px", "fontWeight": "700" }],
+                        "display-xl": ["120px", { "lineHeight": "110px", "letterSpacing": "-0.04em", "fontWeight": "900" }],
+                        "headline-lg": ["48px", { "lineHeight": "52px", "fontWeight": "700" }],
+                        "display-lg": ["80px", { "lineHeight": "84px", "letterSpacing": "-0.02em", "fontWeight": "900" }],
+                        "label-mono": ["13px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        .blink-cursor {
+            animation: blink 1s step-end infinite;
+            border-right: 3px solid #c9f236;
+        }
+
+        @keyframes blink {
+            50% {
+                border-color: transparent;
+            }
+        }
+
+        .vertical-text {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+        }
+
+        .strikethrough-line {
+            position: relative;
+        }
+
+        .strikethrough-line::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 50%;
+            width: 100%;
+            height: 1px;
+            background: #000;
+        }
+
+        .brutalist-border {
+            border: 1px solid #000000;
+        }
+
+        .brutalist-button-hover:hover {
+            background-color: #c9f236;
+            color: #000;
+            transform: translate(-2px, -2px);
+            box-shadow: 2px 2px 0px #000;
+        }
+
+        .brutalist-button-active:active {
+            transform: translate(0, 0);
+            box-shadow: 0px 0px 0px #000;
+        }
+
+        .editorial-rule {
+            border-top: 1px solid #000000;
+        }
+
+        .editorial-rule-v {
+            border-left: 1px solid #000000;
+        }
+
+        /* Custom scrollbar for editorial feel */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #fcf9f8;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #000;
+        }
+
+        /* Animation utilities */
+        .animate-fade-in {
+            animation: fadeIn 0.2s ease-out forwards;
+        }
+
+        .animate-zoom-in {
+            animation: zoomIn 0.2s ease-out forwards;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0.95);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Scroll-triggered reveal */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .scroll-reveal.revealed {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Staggered delay helpers */
+        .delay-100 {
+            transition-delay: 100ms;
+        }
+
+        .delay-200 {
+            transition-delay: 200ms;
+        }
+
+        .delay-300 {
+            transition-delay: 300ms;
+        }
+
+        .delay-400 {
+            transition-delay: 400ms;
+        }
+
+        .delay-500 {
+            transition-delay: 500ms;
+        }
+
+        /* Hero Entrance Keyframes & Animation Classes */
+        .animate-slide-in-left {
+            animation: slideInLeft 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .animate-slide-in-right {
+            animation: slideInRight 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .animate-zoom-fade {
+            animation: zoomFade 1.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .animate-fade-in-delayed {
+            opacity: 0;
+            animation: fadeInDelayed 1.2s cubic-bezier(0.16, 1, 0.3, 1) 0.6s forwards;
+        }
+
+        @keyframes slideInLeft {
+            from {
+                transform: translateX(-60px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideInRight {
+            from {
+                transform: translateX(60px);
+                opacity: 0;
+            }
+
+            to {
+                transform: translateX(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes zoomFade {
+            from {
+                transform: scale(0.85);
+                opacity: 0;
+            }
+
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInDelayed {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Print Media Styles */
+        @media print {
+            body>* {
+                display: none !important;
+            }
+
+            #resume-modal {
+                display: block !important;
+                position: absolute !important;
+                left: 0 !important;
+                top: 0 !important;
+                width: 100% !important;
+                margin: 0 !important;
+                padding: 0 !important;
+                background: white !important;
+                box-shadow: none !important;
+                border: none !important;
+            }
+
+            #resume-modal .print\:hidden {
+                display: none !important;
+            }
+
+            #resume-print-content {
+                display: block !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-background text-on-background font-body-md overflow-x-hidden selection:bg-secondary-container">
+    <!-- TopNavBar -->
+    <nav
+        class="fixed top-0 left-0 w-full z-50 bg-background border-b border-primary flex justify-between items-center px-margin-mobile md:px-margin-desktop py-base">
+        <div class="font-display-lg text-headline-lg-mobile md:text-[32px] uppercase tracking-tighter text-primary">
+            J.M.D.
+        </div>
+        <div class="hidden md:flex gap-gutter items-center">
+            <a class="text-on-surface-variant font-label-mono text-label-mono uppercase hover:bg-secondary-container transition-colors duration-150 px-2 py-1"
+                href="#about">About</a>
+            <a class="text-on-surface-variant font-label-mono text-label-mono uppercase hover:bg-secondary-container transition-colors duration-150 px-2 py-1"
+                href="#skills">Skills</a>
+            <a class="text-on-surface-variant font-label-mono text-label-mono uppercase hover:bg-secondary-container transition-colors duration-150 px-2 py-1"
+                href="#experience">Experience</a>
+            <a class="text-on-surface-variant font-label-mono text-label-mono uppercase hover:bg-secondary-container transition-colors duration-150 px-2 py-1"
+                href="#projects">Projects</a>
+            <a class="text-on-surface-variant font-label-mono text-label-mono uppercase hover:bg-secondary-container transition-colors duration-150 px-2 py-1"
+                href="#contact">Contact</a>
+            <button id="theme-toggle-btn"
+                class="p-2 border border-primary hover:bg-secondary-container transition-colors flex items-center justify-center brutalist-button-active"
+                title="Toggle High Contrast Mode">
+                <span class="material-symbols-outlined text-[18px] block">contrast</span>
+            </button>
+            <a id="resume-btn"
+                class="bg-primary text-on-primary px-6 py-2 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all cursor-pointer">Resume</a>
+        </div>
+        <!-- Mobile Menu Toggle (simplified) -->
+        <button id="menu-btn" class="md:hidden p-2 text-primary focus:outline-none">
+            <span class="material-symbols-outlined">menu</span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu"
+        class="fixed inset-0 z-40 bg-background flex flex-col justify-between p-8 transform translate-x-full transition-transform duration-300 ease-in-out md:hidden border-l border-primary">
+        <div class="flex justify-between items-center mt-12 border-b border-primary pb-4">
+            <div class="font-display-lg text-headline-lg-mobile uppercase tracking-tighter text-primary">J.M.D.</div>
+            <button id="menu-close-btn" class="p-2 text-primary">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <div class="flex flex-col gap-6 my-auto">
+            <a class="text-primary font-display-lg text-headline-lg uppercase hover:underline" href="#about">About</a>
+            <a class="text-primary font-display-lg text-headline-lg uppercase hover:underline" href="#skills">Skills</a>
+            <a class="text-primary font-display-lg text-headline-lg uppercase hover:underline"
+                href="#experience">Experience</a>
+            <a class="text-primary font-display-lg text-headline-lg uppercase hover:underline"
+                href="#projects">Projects</a>
+            <a class="text-primary font-display-lg text-headline-lg uppercase hover:underline"
+                href="#contact">Contact</a>
+        </div>
+        <div class="flex gap-4 border-t border-primary pt-6">
+            <a id="resume-btn-mobile"
+                class="flex-grow bg-primary text-on-primary text-center py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all cursor-pointer">Resume</a>
+            <button id="theme-toggle-btn-mobile"
+                class="p-4 border border-primary hover:bg-secondary-container transition-colors flex items-center justify-center brutalist-button-active w-14"
+                title="Toggle High Contrast Mode">
+                <span class="material-symbols-outlined text-[20px] block">contrast</span>
+            </button>
+        </div>
+    </div>
+
+    <main class="mt-16">
+        <!-- Hero Section -->
+        <section
+            class="min-h-screen flex flex-col justify-center px-margin-mobile md:px-margin-desktop relative overflow-hidden">
+            <div
+                class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-full text-center pointer-events-none opacity-[0.03] select-none">
+                <h1 class="font-display-xl text-[14vw] md:text-[18vw] leading-none animate-zoom-fade">PORTFOLIO</h1>
+            </div>
+            <div class="z-10 mt-20">
+                <h1
+                    class="font-display-xl text-[80px] md:text-[180px] leading-tight flex flex-col items-start overflow-hidden">
+                    <span class="tracking-tighter animate-slide-in-left">Justine Mae</span>
+                    <span
+                        class="tracking-tighter italic md:-mt-10 self-end md:mr-20 animate-slide-in-right">Daga-ang</span>
+                </h1>
+                <div
+                    class="mt-12 flex flex-col md:flex-row md:items-end justify-between border-t border-primary pt-8 animate-fade-in-delayed">
+                    <div>
+                        <p class="font-label-mono text-headline-lg-mobile md:text-headline-lg flex items-center gap-2">
+                            <span id="typed-text"></span><span class="blink-cursor h-8 w-1"></span>
+                        </p>
+                        <p class="font-body-lg text-on-surface-variant mt-2 max-w-xl">
+                            Building full-stack web applications and AI-powered platforms. Proficient in Next.js, React,
+                            Node.js, and integrating agentic workflows for robust digital experiences.
+                        </p>
+                    </div>
+                    <div class="mt-8 md:mt-0 flex gap-4">
+                        <a class="brutalist-border px-8 py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all cursor-pointer"
+                            href="#projects">View My Work</a>
+                        <a class="bg-primary text-on-primary px-8 py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all cursor-pointer"
+                            href="#contact">Get In Touch</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- About Section -->
+        <section
+            class="editorial-rule px-margin-mobile md:px-margin-desktop py-24 grid grid-cols-1 md:grid-cols-12 gap-gutter bg-surface"
+            id="about">
+            <div class="md:col-span-2 hidden md:block">
+                <h2 class="vertical-text font-display-lg text-display-lg uppercase opacity-20 sticky top-32">About</h2>
+            </div>
+            <div class="md:col-span-1 md:hidden mb-8">
+                <h2 class="font-display-lg text-headline-lg uppercase underline decoration-rule-thick">About</h2>
+            </div>
+            <div class="md:col-span-5 flex flex-col gap-8 scroll-reveal">
+                <div class="aspect-square bg-surface-variant relative overflow-hidden group">
+                    <img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                        data-alt="A striking studio portrait of a young professional woman with a minimalist and editorial aesthetic. She has dark hair and a confident expression, set against a clean, architectural background with high-contrast shadows. The image captures a modern, technology-focused mood with a monochromatic color palette and sharp visual clarity, evoking a high-end magazine feature."
+                        src="images/profilepic.jpg">
+                    <div class="absolute bottom-0 right-0 bg-secondary-container p-4 font-label-mono text-label-mono">
+                        FIG. 01 / IDENTITY
+                    </div>
+                </div>
+                <div>
+                    <p class="font-label-mono text-on-primary-fixed-variant uppercase tracking-widest mb-2">Location</p>
+                    <p class="font-body-lg" data-location="Taguig City">Taguig City, Philippines</p>
+                </div>
+            </div>
+            <div class="md:col-span-5 flex flex-col justify-center space-y-12 scroll-reveal delay-200">
+                <div class="space-y-6">
+                    <h3 class="font-headline-lg text-headline-lg italic">The Background</h3>
+                    <p class="font-body-lg leading-relaxed text-on-surface-variant">
+                        I am a passionate, detail-oriented, and fast-learning Software Developer and recent BS
+                        Information Technology graduate. I specialize in building full-stack web applications and
+                        AI-powered systems. I take pride in writing clean, reliable code and always look for ways to
+                        optimize system architecture, collaborating with cross-functional teams to build next-generation
+                        applications.
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 border-t border-primary pt-8">
+                        <div>
+                            <p class="font-label-mono uppercase text-on-surface-variant text-[11px] mb-2">Communication
+                            </p>
+                            <a class="font-body-md block hover:underline"
+                                href="mailto:dagaangjustinemae06@gmail.com">dagaangjustinemae06@gmail.com</a>
+                        </div>
+                        <div>
+                            <p class="font-label-mono uppercase text-on-surface-variant text-[11px] mb-2">Network</p>
+                            <div class="flex gap-4">
+                                <a class="hover:text-secondary-fixed-dim transition-colors"
+                                    href="https://linkedin.com/in/justine-mae-daga-ang-35b714385"
+                                    target="_blank">LinkedIn</a>
+                                <a class="hover:text-secondary-fixed-dim transition-colors"
+                                    href="https://github.com/iiammae" target="_blank">GitHub</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section class="editorial-rule px-margin-mobile md:px-margin-desktop py-24" id="skills">
+            <h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase mb-16">Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-y-16 md:gap-gutter">
+                <!-- Group 1 -->
+                <div class="space-y-6 scroll-reveal">
+                    <h4
+                        class="font-label-mono uppercase border-b border-primary pb-2 flex justify-between items-center">
+                        <span class="">Languages</span>
+                        <span class="text-[10px]">01</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">C /
+                            C++</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">PYTHON</span>
+                        <span
+                            class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">JAVASCRIPT</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">JAVA</span>
+                    </div>
+                </div>
+                <!-- Group 2 -->
+                <div class="space-y-6 scroll-reveal delay-100">
+                    <h4
+                        class="font-label-mono uppercase border-b border-primary pb-2 flex justify-between items-center">
+                        <span class="">Frameworks</span>
+                        <span class="text-[10px]">02</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">REACT.JS</span>
+                        <span
+                            class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">NEXT.JS</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">SPRING
+                            BOOT</span>
+                    </div>
+                </div>
+                <!-- Group 3 -->
+                <div class="space-y-6 scroll-reveal delay-200">
+                    <h4
+                        class="font-label-mono uppercase border-b border-primary pb-2 flex justify-between items-center">
+                        <span class="">Databases &amp; Cloud</span>
+                        <span class="text-[10px]">03</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">POSTGRESQL</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">MS SQL</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">MYSQL</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">DOCKER</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">AWS
+                            SERVICES</span>
+                    </div>
+                </div>
+                <!-- Group 4 -->
+                <div class="space-y-6 scroll-reveal delay-300">
+                    <h4
+                        class="font-label-mono uppercase border-b border-primary pb-2 flex justify-between items-center">
+                        <span class="">AI Tools &amp; Assistants</span>
+                        <span class="text-[10px]">04</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">CLAUDE</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">CURSOR</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">GITHUB
+                            COPILOT</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">CHATGPT</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">GOOGLE
+                            GEMINI</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">OPENAI
+                            CODEX</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">KIRO</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">GOOGLE
+                            STITCH</span>
+                        <span class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">V0
+                            (VERCEL)</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">LOVABLE</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">BOLT</span>
+                        <span
+                            class="bg-secondary-container text-primary px-3 py-1 font-label-mono text-label-mono">PERPLEXITY
+                            AI</span>
+                    </div>
+                </div>
+                <!-- Group 5 -->
+                <div class="space-y-6 scroll-reveal delay-400">
+                    <h4
+                        class="font-label-mono uppercase border-b border-primary pb-2 flex justify-between items-center">
+                        <span class="">Productivity &amp; Collaboration</span>
+                        <span class="text-[10px]">05</span>
+                    </h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">SLACK</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">GITHUB</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">JIRA</span>
+                        <span class="bg-primary text-on-primary px-3 py-1 font-label-mono text-label-mono">N8N</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Experience Section -->
+        <section class="editorial-rule px-margin-mobile md:px-margin-desktop py-24 bg-surface-container-low"
+            id="experience">
+            <h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase mb-16">Experience</h2>
+            <div class="max-w-5xl mx-auto">
+                <div
+                    class="grid grid-cols-1 md:grid-cols-12 gap-8 border-l-rule-thick border-primary pl-8 py-4 scroll-reveal">
+                    <div class="md:col-span-3">
+                        <p class="font-label-mono text-label-mono uppercase text-on-surface-variant">Feb — May 2026</p>
+                        <p class="font-label-mono text-[11px] text-secondary">ACTIVE ENGAGEMENT</p>
+                    </div>
+                    <div class="md:col-span-9 space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg class="w-12 h-12 brutalist-border" viewBox="0 0 100 100" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect width="100" height="100" rx="20" fill="white" />
+                                    <path d="M28 25 H42 L56 75 H42 L28 25 Z" fill="black" />
+                                    <path d="M14 62 L26 75 H14 V62 Z" fill="black" />
+                                    <rect x="66" y="25" width="20" height="50" fill="black" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="font-headline-lg text-headline-lg">Software Development Intern</h3>
+                                <p class="font-body-lg font-bold text-primary">Make Technology Inc.</p>
+                            </div>
+                        </div>
+                        <p class="font-body-md text-on-surface-variant max-w-2xl">
+                            Contributed to full-stack feature development, database optimization, and end-to-end testing
+                            cycles while integrating AI-assisted build workflows.
+                        </p>
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-4">
+                                <span
+                                    class="bg-primary text-on-primary font-label-mono px-1.5 py-0.5 text-[11px] uppercase tracking-wider">Web</span>
+                                <p class="font-body-md">Developed responsive web applications using Next.js, React.js,
+                                    and Tailwind CSS, improving user engagement by 15%.</p>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span
+                                    class="bg-primary text-on-primary font-label-mono px-1.5 py-0.5 text-[11px] uppercase tracking-wider">Data</span>
+                                <p class="font-body-md">Optimized database queries in MongoDB and PostgreSQL, reducing
+                                    query response time by 20%, and managed database schemas and migrations using Prisma
+                                    ORM.</p>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span
+                                    class="bg-secondary-container text-primary font-label-mono px-1.5 py-0.5 text-[11px] uppercase tracking-wider font-bold">AI</span>
+                                <p class="font-body-md">Gained hands-on experience with AI Build Workflows and agentic
+                                    development patterns, including designing Skills and Agents for task automation, and
+                                    integrating LLM-powered features into production-grade applications.</p>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span
+                                    class="bg-primary text-on-primary font-label-mono px-1.5 py-0.5 text-[11px] uppercase tracking-wider">Team</span>
+                                <p class="font-body-md">Collaborated with a team of 4 including PMs, POs, Developers,
+                                    and QA, implementing RESTful APIs with Node.js and Express.</p>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span
+                                    class="bg-primary text-on-primary font-label-mono px-1.5 py-0.5 text-[11px] uppercase tracking-wider">QA</span>
+                                <p class="font-body-md">Wrote Playwright end-to-end tests and smoke tests to verify
+                                    critical user flows before each deployment.</p>
+                            </li>
+                            <li class="flex items-start gap-4">
+                                <span
+                                    class="bg-primary text-on-primary font-label-mono px-1.5 py-0.5 text-[11px] uppercase tracking-wider">Stack</span>
+                                <p class="font-label-mono text-label-mono uppercase opacity-70">Next.js, React.js,
+                                    Node.js, Express, MongoDB, PostgreSQL, Prisma ORM, Tailwind CSS, Playwright</p>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="editorial-rule px-margin-mobile md:px-margin-desktop py-24" id="projects">
+            <div class="flex justify-between items-baseline mb-24">
+                <h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase">Projects</h2>
+                <p class="hidden md:block font-label-mono text-label-mono uppercase opacity-40">Selected Works /
+                    2024-2025</p>
+            </div>
+            <div class="grid grid-cols-1 gap-32">
+                <!-- Project 01 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter group scroll-reveal">
+                    <div class="md:col-span-7 brutalist-border relative overflow-hidden h-[400px]">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="A futuristic dashboard interface for a software called Opero. The UI is displayed on a high-resolution dark mode screen, featuring vibrant data visualizations, sleek neon accents, and complex project management modules. The setting is a clean, glass-dominated workspace with subtle atmospheric reflections. Professional, minimalist tech aesthetic with deep contrast and sharp detail."
+                            src="images/opero.png">
+                        <div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-10 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 flex flex-col justify-between pt-4 md:pt-0">
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <span class="font-display-xl text-display-lg leading-none opacity-10">01</span>
+                                <h3 class="font-headline-lg text-headline-lg">Opero</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">NEXT.JS</span>
+                                <span
+                                    class="font-label-mono text-[11px] border border-primary px-2 py-1">TYPESCRIPT</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">CLAUDE
+                                    API</span>
+                                <span
+                                    class="font-label-mono text-[11px] border border-primary px-2 py-1">POSTGRESQL</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">PRISMA</span>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant">
+                                An Agentic Business Operations Platform. Built a multi-tenant, AI-native platform solo
+                                in 28 days, centralising proposals, project tracking, meeting intelligence, and SOPs
+                                into a single AI-powered workspace.
+                            </p>
+                            <ul class="space-y-2 list-disc list-inside font-body-md text-on-surface-variant">
+                                <li class="">Engineered 9 AI Skills and 4 AI Agents using Anthropic's Claude API for
+                                    instant proposal drafting and SOP generation.</li>
+                                <li class="">Designed secure multi-tenant architecture with JWT scoping and integrated
+                                    Stripe billing and meeting intelligence agents.</li>
+                            </ul>
+                        </div>
+                        <a class="mt-8 md:self-start brutalist-border px-8 py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all inline-flex items-center gap-2"
+                            href="https://opero-app-beta.vercel.app/" target="_blank">
+                            Live App <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 02 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter group md:flex-row-reverse scroll-reveal">
+                    <div class="md:col-span-7 md:order-2 brutalist-border relative overflow-hidden h-[400px]">
+                        <img id="capstone-main-img" class="w-full h-full object-cover transition-all duration-500"
+                            src="images/scheduling.png" alt="Capstone Scheduling System Login">
+                        <div class="absolute bottom-4 left-4 flex gap-2 z-20">
+                            <img onclick="changeCapstoneImage('images/scheduling.png', this)"
+                                class="w-12 h-10 object-cover brutalist-border cursor-pointer opacity-100 border-2 border-secondary-container transition-all"
+                                src="images/scheduling.png" alt="Login View">
+                            <img onclick="changeCapstoneImage('images/scheduling1.png', this)"
+                                class="w-12 h-10 object-cover brutalist-border cursor-pointer opacity-60 hover:opacity-100 border border-primary transition-all"
+                                src="images/scheduling1.png" alt="Dashboard View">
+                            <img onclick="changeCapstoneImage('images/scheduling2.png', this)"
+                                class="w-12 h-10 object-cover brutalist-border cursor-pointer opacity-60 hover:opacity-100 border border-primary transition-all"
+                                src="images/scheduling2.png" alt="Room Management View">
+                            <img onclick="changeCapstoneImage('images/scheduling3.png', this)"
+                                class="w-12 h-10 object-cover brutalist-border cursor-pointer opacity-60 hover:opacity-100 border border-primary transition-all"
+                                src="images/scheduling3.png" alt="Timetable Calendar Grid View">
+                            <img onclick="changeCapstoneImage('images/scheduling4.png', this)"
+                                class="w-12 h-10 object-cover brutalist-border cursor-pointer opacity-60 hover:opacity-100 border border-primary transition-all"
+                                src="images/scheduling4.png" alt="Expertise Requests View">
+                        </div>
+                    </div>
+                    <div class="md:col-span-5 md:order-1 flex flex-col justify-between pt-4 md:pt-0">
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <span class="font-display-xl text-display-lg leading-none opacity-10">02</span>
+                                <h3 class="font-headline-lg text-headline-lg">Systematic Class Scheduling System</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">JAVA</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">SPRING
+                                    BOOT</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">MYSQL</span>
+                                <span
+                                    class="font-label-mono text-[11px] border border-primary px-2 py-1">OR-TOOLS</span>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant">
+                                Capstone Project. A web-based automated class timetabling system that assigns faculty,
+                                classrooms, days, and time slots to course sections while satisfying complex
+                                institutional constraints.
+                            </p>
+                            <ul class="space-y-2 list-disc list-inside font-body-md text-on-surface-variant">
+                                <li class="">Implemented Google OR-Tools CP-SAT with Large Neighbourhood Search to
+                                    enforce hard constraints and optimize schedules.</li>
+                                <li class="">Designed a database layer using JdbcTemplate with 27 Flyway migrations,
+                                    role-based access control, and Apache POI integrations.</li>
+                            </ul>
+                        </div>
+                        <a class="mt-8 md:self-start brutalist-border px-8 py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all inline-flex items-center gap-2"
+                            href="https://github.com/iiammae" target="_blank">
+                            GitHub <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+                <!-- Project 03 -->
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter group scroll-reveal">
+                    <div class="md:col-span-7 brutalist-border relative overflow-hidden h-[400px]">
+                        <img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="A tech-heavy visualization of an open-source logistics tracking system called OpenTrack. The image features a map-based dashboard with dynamic route lines and real-time status indicators. The color palette is primary black and white with vivid acid-green data overlays. High-contrast, brutalist UI style with oversized typography and technical grid lines, creating an authoritative and modern tech impression."
+                            src="images/opentrack.png">
+                    </div>
+                    <div class="md:col-span-5 flex flex-col justify-between pt-4 md:pt-0">
+                        <div class="space-y-6">
+                            <div class="flex items-center gap-4">
+                                <span class="font-display-xl text-display-lg leading-none opacity-10">03</span>
+                                <h3 class="font-headline-lg text-headline-lg">OpenTrack</h3>
+                            </div>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">JAVA</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">SPRING
+                                    BOOT</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">MYSQL</span>
+                                <span
+                                    class="font-label-mono text-[11px] border border-primary px-2 py-1">LEAFLET.JS</span>
+                                <span class="font-label-mono text-[11px] border border-primary px-2 py-1">DOCKER</span>
+                            </div>
+                            <p class="font-body-md text-on-surface-variant">
+                                A Vehicle Management System. Designed a client-server fleet management system providing
+                                real-time visibility of bus operations, eliminating manual logbooks and reducing ghost
+                                trips.
+                            </p>
+                            <ul class="space-y-2 list-disc list-inside font-body-md text-on-surface-variant">
+                                <li class="">Implemented real-time GPS tracking using the HTML5 Geolocation API,
+                                    transmitting live location updates every 5-10 seconds.</li>
+                                <li class="">Built a dispatcher dashboard with Leaflet.js and OpenStreetMap to visualize
+                                    live bus locations, driver status, and trip details.</li>
+                            </ul>
+                        </div>
+                        <a class="mt-8 md:self-start brutalist-border px-8 py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all inline-flex items-center gap-2"
+                            href="https://navigation-microservice.onrender.com" target="_blank">
+                            Live App <span class="material-symbols-outlined text-[16px]">arrow_outward</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education Section -->
+        <section
+            class="editorial-rule bg-secondary-container px-margin-mobile md:px-margin-desktop py-24 overflow-hidden relative"
+            id="education">
+            <div
+                class="absolute right-0 top-0 opacity-10 font-display-xl text-[160px] md:text-[200px] select-none pointer-events-none uppercase">
+                ACADEMIC</div>
+            <div class="relative z-10">
+                <div class="flex items-center gap-4 mb-12">
+                    <h2 class="font-display-lg text-headline-lg-mobile md:text-headline-lg uppercase">Education</h2>
+                </div>
+                <div class="max-w-4xl bg-background brutalist-border p-8 md:p-16 scroll-reveal">
+                    <h3 class="font-display-lg text-headline-lg mb-6">BS in Information Technology</h3>
+                    <p class="font-body-lg font-bold text-primary mb-2">Emilio Aguinaldo College - Manila</p>
+                    <p class="font-label-mono text-secondary font-bold mb-4">Aug 2022 — Jul 2026</p>
+                    <p class="font-body-md text-on-surface-variant leading-relaxed max-w-2xl text-[15px]">
+                        Gained comprehensive foundational and practical knowledge in software engineering, database
+                        management systems, network infrastructure, and cybersecurity. Specialized in full-stack web
+                        development, backend database optimizations, and integrating intelligent, LLM-powered
+                        development workflows.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Certifications Section -->
+        <section class="editorial-rule px-margin-mobile md:px-margin-desktop py-24" id="certifications">
+            <h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase mb-16">Certs &amp;
+                Accreditations</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 scroll-reveal">
+                <div
+                    class="brutalist-border p-4 flex justify-between items-center hover:bg-secondary-container transition-colors">
+                    <span class="font-label-mono">Academic Scholar &amp; Dean's Lister</span>
+                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                </div>
+                <div
+                    class="brutalist-border p-4 flex justify-between items-center hover:bg-secondary-container transition-colors">
+                    <span class="font-label-mono">Vercel: Next.js SEO Fundamentals</span>
+                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                </div>
+                <div
+                    class="brutalist-border p-4 flex justify-between items-center hover:bg-secondary-container transition-colors">
+                    <span class="font-label-mono">Vercel: Next.js App Router Fundamentals</span>
+                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                </div>
+                <div
+                    class="brutalist-border p-4 flex justify-between items-center hover:bg-secondary-container transition-colors">
+                    <span class="font-label-mono">Simplilearn: Introduction to Jira</span>
+                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                </div>
+                <div
+                    class="brutalist-border p-4 flex justify-between items-center hover:bg-secondary-container transition-colors">
+                    <span class="font-label-mono">Cisco: Introduction to Cybersecurity</span>
+                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                </div>
+                <div
+                    class="brutalist-border p-4 flex justify-between items-center hover:bg-secondary-container transition-colors">
+                    <span class="font-label-mono">ISC2: Candidate</span>
+                    <span class="material-symbols-outlined text-[16px]">verified</span>
+                </div>
+            </div>
+        </section>
+        <!-- GitHub Section -->
+        <section class="editorial-rule px-margin-mobile md:px-margin-desktop py-24 bg-surface">
+            <div class="flex flex-col md:flex-row justify-between items-end gap-8 mb-16">
+                <div>
+                    <h2 class="font-display-lg text-headline-lg-mobile md:text-display-lg uppercase leading-none">GitHub
+                    </h2>
+                    <a class="font-label-mono text-headline-lg-mobile hover:underline"
+                        href="https://github.com/iiammae">@iiammae</a>
+                </div>
+                <div class="font-label-mono text-label-mono uppercase brutalist-border px-4 py-2">
+                    <span class="text-secondary-fixed-dim">●</span> 142 Contributions this year
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+                <a href="https://github.com/iiammae/opero" target="_blank"
+                    class="brutalist-border p-8 bg-background group cursor-pointer hover:shadow-[8px_8px_0px_#000] transition-all block scroll-reveal">
+                    <div class="flex justify-between mb-4">
+                        <span class="material-symbols-outlined">folder_open</span>
+                        <span
+                            class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                    </div>
+                    <h4 class="font-headline-lg text-headline-lg-mobile mb-2">opero</h4>
+                    <p class="font-body-md text-on-surface-variant mb-6">Opero — Agentic Business Operations Platform
+                        (AI-native multi-tenant SaaS)</p>
+                    <div class="flex items-center gap-4 font-label-mono text-[11px]">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#f1e05a]"></span>
+                            JavaScript</span>
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[12px]">star</span> 12</span>
+                    </div>
+                </a>
+                <a href="https://github.com/iiammae/opentrack-system" target="_blank"
+                    class="brutalist-border p-8 bg-background group cursor-pointer hover:shadow-[8px_8px_0px_#000] transition-all block scroll-reveal delay-100">
+                    <div class="flex justify-between mb-4">
+                        <span class="material-symbols-outlined">folder_open</span>
+                        <span
+                            class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                    </div>
+                    <h4 class="font-headline-lg text-headline-lg-mobile mb-2">opentrack-system</h4>
+                    <p class="font-body-md text-on-surface-variant mb-6">A web-based tracking and management system
+                        deployed on Render</p>
+                    <div class="flex items-center gap-4 font-label-mono text-[11px]">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#b07219]"></span>
+                            Java</span>
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[12px]">star</span> 8</span>
+                    </div>
+                </a>
+                <a href="https://github.com/iiammae/cinema-booking-system" target="_blank"
+                    class="brutalist-border p-8 bg-background group cursor-pointer hover:shadow-[8px_8px_0px_#000] transition-all block scroll-reveal delay-200">
+                    <div class="flex justify-between mb-4">
+                        <span class="material-symbols-outlined">folder_open</span>
+                        <span
+                            class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                    </div>
+                    <h4 class="font-headline-lg text-headline-lg-mobile mb-2">cinema-booking-system</h4>
+                    <p class="font-body-md text-on-surface-variant mb-6">Spring Boot cinema ticket booking system with
+                        admin panel</p>
+                    <div class="flex items-center gap-4 font-label-mono text-[11px]">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#e34c26]"></span>
+                            HTML</span>
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[12px]">star</span> 15</span>
+                    </div>
+                </a>
+                <a href="https://github.com/iiammae/My-First-Strapi-Project" target="_blank"
+                    class="brutalist-border p-8 bg-background group cursor-pointer hover:shadow-[8px_8px_0px_#000] transition-all block scroll-reveal delay-300">
+                    <div class="flex justify-between mb-4">
+                        <span class="material-symbols-outlined">folder_open</span>
+                        <span
+                            class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                    </div>
+                    <h4 class="font-headline-lg text-headline-lg-mobile mb-2">My-First-Strapi-Project</h4>
+                    <p class="font-body-md text-on-surface-variant mb-6">Headless CMS and content API backend utilizing
+                        Strapi, React, and Node.js</p>
+                    <div class="flex items-center gap-4 font-label-mono text-[11px]">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#3178c6]"></span>
+                            TypeScript</span>
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[12px]">star</span> 6</span>
+                    </div>
+                </a>
+                <a href="https://github.com/iiammae/otaku-ecommerce" target="_blank"
+                    class="brutalist-border p-8 bg-background group cursor-pointer hover:shadow-[8px_8px_0px_#000] transition-all block scroll-reveal delay-400">
+                    <div class="flex justify-between mb-4">
+                        <span class="material-symbols-outlined">folder_open</span>
+                        <span
+                            class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                    </div>
+                    <h4 class="font-headline-lg text-headline-lg-mobile mb-2">otaku-ecommerce</h4>
+                    <p class="font-body-md text-on-surface-variant mb-6">E-commerce platform tailored for anime
+                        merchandise and collectibles</p>
+                    <div class="flex items-center gap-4 font-label-mono text-[11px]">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#3178c6]"></span>
+                            TypeScript</span>
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[12px]">star</span> 10</span>
+                    </div>
+                </a>
+                <a href="https://github.com/iiammae/nextjs-blog" target="_blank"
+                    class="brutalist-border p-8 bg-background group cursor-pointer hover:shadow-[8px_8px_0px_#000] transition-all block scroll-reveal delay-500">
+                    <div class="flex justify-between mb-4">
+                        <span class="material-symbols-outlined">folder_open</span>
+                        <span
+                            class="material-symbols-outlined opacity-0 group-hover:opacity-100 transition-opacity">arrow_forward</span>
+                    </div>
+                    <h4 class="font-headline-lg text-headline-lg-mobile mb-2">nextjs-blog</h4>
+                    <p class="font-body-md text-on-surface-variant mb-6">Personal blogging platform and content site
+                        built with Next.js and Tailwind CSS</p>
+                    <div class="flex items-center gap-4 font-label-mono text-[11px]">
+                        <span class="flex items-center gap-1"><span class="w-2 h-2 rounded-full bg-[#f1e05a]"></span>
+                            JavaScript</span>
+                        <span class="flex items-center gap-1"><span
+                                class="material-symbols-outlined text-[12px]">star</span> 4</span>
+                    </div>
+                </a>
+            </div>
+            <!-- Mock Contribution Graph -->
+            <div class="mt-16 overflow-x-auto pb-4">
+                <div id="github-graph" class="flex gap-1 min-w-[800px]"></div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="editorial-rule px-margin-mobile md:px-margin-desktop py-48 bg-primary text-on-primary"
+            id="contact">
+            <div class="max-w-5xl mx-auto text-center">
+                <h2 class="font-display-xl text-headline-lg-mobile md:text-display-xl uppercase mb-12 italic">Let's
+                    Connect</h2>
+                <p class="font-body-lg text-surface-variant mb-16 max-w-2xl mx-auto">
+                    Interested in discussing a project, a collaboration, or just want to talk about the future of AI in
+                    software engineering? Reach out.
+                </p>
+                <div class="flex flex-col md:flex-row gap-8 justify-center">
+                    <button id="contact-btn"
+                        class="bg-secondary-container text-primary px-12 py-6 font-display-lg text-headline-lg-mobile uppercase hover:scale-105 transition-transform">
+                        Send Message
+                    </button>
+                    <div class="flex gap-8 items-center justify-center">
+                        <a class="font-label-mono text-label-mono uppercase hover:text-secondary-container"
+                            href="https://linkedin.com/in/justine-mae-daga-ang-35b714385" target="_blank">LinkedIn</a>
+                        <a class="font-label-mono text-label-mono uppercase hover:text-secondary-container"
+                            href="https://github.com/iiammae" target="_blank">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="bg-primary text-on-primary px-margin-mobile md:px-margin-desktop pt-24 pb-8 space-y-gutter relative overflow-hidden">
+        <div
+            class="absolute bottom-0 right-0 opacity-10 font-display-xl text-[120px] md:text-[240px] leading-none pointer-events-none whitespace-nowrap">
+            JUSTINE MAE DAGA-ANG
+        </div>
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end relative z-10 gap-16 md:gap-0">
+            <div class="max-w-md">
+                <p class="font-label-mono text-label-mono uppercase opacity-50 mb-4">Final Thought</p>
+                <h3 class="font-display-lg text-headline-lg uppercase italic">"First, solve the problem. Then, write the
+                    code."</h3>
+                <span class="block font-label-mono text-[10px] opacity-40 mt-2">// John Johnson</span>
+            </div>
+            <div class="flex flex-col items-end">
+                <div class="font-display-xl text-headline-lg md:text-[60px] leading-none mb-8">Justine Mae</div>
+                <div class="flex gap-8">
+                    <a class="font-label-mono text-label-mono uppercase hover:text-secondary-fixed transition-all duration-200"
+                        href="https://linkedin.com/in/justine-mae-daga-ang-35b714385" target="_blank">LinkedIn</a>
+                    <a class="font-label-mono text-label-mono uppercase hover:text-secondary-fixed transition-all duration-200"
+                        href="https://github.com/iiammae" target="_blank">GitHub</a>
+                </div>
+            </div>
+        </div>
+        <div
+            class="border-t border-on-primary/20 pt-8 flex flex-col md:flex-row justify-between items-center text-[11px] font-label-mono opacity-50 relative z-10">
+            <p class="">© 2026 JUSTINE MAE DAGA-ANG. FULL STACK DEVELOPER.</p>
+            <p class="uppercase">Built with precision &amp; Next.js</p>
+        </div>
+    </footer>
+    <!-- GitHub Tooltip -->
+    <div id="github-tooltip"
+        class="absolute hidden bg-primary text-on-primary font-label-mono text-[11px] px-2 py-1 pointer-events-none z-50 brutalist-border shadow-md">
+    </div>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal"
+        class="fixed inset-0 z-50 overflow-y-auto hidden bg-primary/40 backdrop-blur-sm flex justify-center items-center p-4">
+        <div class="bg-background w-full max-w-xl brutalist-border p-8 relative animate-zoom-in">
+            <button id="contact-close-btn"
+                class="absolute top-4 right-4 p-2 hover:bg-primary hover:text-on-primary transition-all">
+                <span class="material-symbols-outlined text-[20px] block">close</span>
+            </button>
+            <div class="border-b border-primary pb-4 mb-6">
+                <h3 class="font-display-lg text-headline-lg uppercase italic">Send Message</h3>
+                <p class="font-label-mono text-[12px] text-secondary mt-1">Establishing secure connection...</p>
+            </div>
+            <form id="contact-form" class="space-y-4">
+                <div>
+                    <label class="block font-label-mono text-label-mono uppercase mb-1" for="contact-name">Name</label>
+                    <input type="text" id="contact-name" required
+                        class="w-full bg-background border border-primary p-3 focus:outline-none focus:bg-secondary-container transition-colors font-body-md"
+                        placeholder="Enter your name">
+                </div>
+                <div>
+                    <label class="block font-label-mono text-label-mono uppercase mb-1"
+                        for="contact-email">Email</label>
+                    <input type="email" id="contact-email" required
+                        class="w-full bg-background border border-primary p-3 focus:outline-none focus:bg-secondary-container transition-colors font-body-md"
+                        placeholder="Enter your email">
+                </div>
+                <div>
+                    <label class="block font-label-mono text-label-mono uppercase mb-1"
+                        for="contact-subject">Subject</label>
+                    <input type="text" id="contact-subject" required
+                        class="w-full bg-background border border-primary p-3 focus:outline-none focus:bg-secondary-container transition-colors font-body-md"
+                        placeholder="How can I help?">
+                </div>
+                <div>
+                    <label class="block font-label-mono text-label-mono uppercase mb-1"
+                        for="contact-message">Message</label>
+                    <textarea id="contact-message" rows="4" required
+                        class="w-full bg-background border border-primary p-3 focus:outline-none focus:bg-secondary-container transition-colors font-body-md"
+                        placeholder="Write your message..."></textarea>
+                </div>
+                <button type="submit"
+                    class="w-full bg-primary text-on-primary py-4 font-label-mono text-label-mono uppercase brutalist-button-hover brutalist-button-active transition-all">
+                    Transmit Message
+                </button>
+            </form>
+            <div id="contact-status"
+                class="hidden font-label-mono text-[12px] bg-primary text-on-primary p-4 space-y-1 brutalist-border mt-4 h-48 overflow-y-auto">
+            </div>
+        </div>
+    </div>
+
+    <!-- Resume/CV Modal -->
+    <div id="resume-modal"
+        class="fixed inset-0 z-50 overflow-y-auto hidden bg-primary/40 backdrop-blur-sm flex justify-center items-start p-4 md:p-12">
+        <div class="bg-background w-full max-w-4xl brutalist-border p-6 md:p-12 relative my-8 animate-zoom-in">
+            <div class="flex justify-between items-center border-b border-primary pb-4 mb-8 print:hidden">
+                <div class="font-label-mono text-label-mono text-secondary font-bold">CURRICULUM VITAE</div>
+                <div class="flex gap-4">
+                    <a href="Justine_Mae_Dagaang_Resume.pdf" download="Justine_Mae_Dagaang_Resume.pdf"
+                        class="brutalist-border px-4 py-2 bg-secondary-container text-primary font-label-mono text-[12px] uppercase brutalist-button-hover brutalist-button-active transition-all flex items-center gap-1">
+                        <span class="material-symbols-outlined text-[16px]">download</span> Download PDF
+                    </a>
+                    <button onclick="window.print()"
+                        class="brutalist-border px-4 py-2 font-label-mono text-[12px] uppercase brutalist-button-hover brutalist-button-active transition-all flex items-center gap-1">
+                        <span class="material-symbols-outlined text-[16px]">print</span> Print / Save PDF
+                    </button>
+                    <button id="resume-close-btn"
+                        class="p-2 brutalist-border hover:bg-primary hover:text-on-primary transition-all">
+                        <span class="material-symbols-outlined text-[20px] block">close</span>
+                    </button>
+                </div>
+            </div>
+            <div id="resume-print-content" class="text-primary">
+                <div class="flex flex-col md:flex-row justify-between items-start border-b border-primary pb-8 mb-8">
+                    <div>
+                        <h1 class="font-display-lg text-[40px] md:text-[50px] leading-tight uppercase tracking-tighter">
+                            Justine Mae L. Daga-ang</h1>
+                        <p class="font-label-mono text-headline-lg-mobile md:text-[20px] text-secondary mt-2">Software
+                            Developer</p>
+                    </div>
+                    <div class="mt-4 md:mt-0 text-left md:text-right font-label-mono text-[12px] space-y-1">
+                        <p>Taguig City, Metro Manila, Philippines</p>
+                        <p>Phone: 09054936683</p>
+                        <p>Email: <a href="mailto:dagaangjustinemae06@gmail.com"
+                                class="hover:underline">dagaangjustinemae06@gmail.com</a></p>
+                        <p>LinkedIn: <a href="https://linkedin.com/in/justine-mae-daga-ang-35b714385" target="_blank"
+                                class="hover:underline">linkedin.com/in/justine-mae-daga-ang-35b714385</a></p>
+                        <p>GitHub: <a href="https://github.com/iiammae" target="_blank"
+                                class="hover:underline">github.com/iiammae</a></p>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                    <div class="md:col-span-4 space-y-8">
+                        <div>
+                            <h3
+                                class="font-label-mono text-label-mono border-b border-primary pb-1 mb-3 uppercase font-bold">
+                                Profile</h3>
+                            <p class="font-body-md text-on-surface-variant leading-relaxed text-[13px]">
+                                A passionate, detail-oriented, and fast-learning Software Developer and recent BS
+                                Information Technology graduate who enjoys building full-stack web applications and
+                                AI-powered platforms. Proficient in Next.js, React, Node.js, PostgreSQL, Prisma, Claude,
+                                GitHub Copilot, Cursor, and V0.
+                            </p>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-label-mono text-label-mono border-b border-primary pb-1 mb-3 uppercase font-bold">
+                                Technical Skills</h3>
+                            <div class="space-y-4 font-label-mono text-[11px] text-on-surface-variant">
+                                <div>
+                                    <p class="font-bold text-primary">Languages:</p>
+                                    <p>C/C++, Python, JavaScript, Java</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-primary">Frameworks:</p>
+                                    <p>React.js, Next.js, Spring Boot</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-primary">Cloud / Databases / Tech Stack:</p>
+                                    <p>PostgreSQL, MS SQL, MySQL, Docker, AWS Services</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-primary">AI Tools &amp; Assistants:</p>
+                                    <p>GitHub Copilot, Cursor, Claude (Anthropic), ChatGPT (OpenAI), Google Gemini,
+                                        OpenAI Codex, Kiro, Google Stitch, V0 (Vercel), Lovable, Bolt, Perplexity AI</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-primary">Productivity &amp; Collaboration:</p>
+                                    <p>Slack, GitHub, JIRA, n8n</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-label-mono text-label-mono border-b border-primary pb-1 mb-3 uppercase font-bold">
+                                Education</h3>
+                            <div class="font-body-md text-[13px]">
+                                <p class="font-bold">BS in Information Technology</p>
+                                <p class="text-on-surface-variant">Emilio Aguinaldo College - Manila</p>
+                                <p class="text-secondary text-[11px] font-label-mono mt-0.5">Aug 2022 — Jul 2026</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-8 space-y-8">
+                        <div>
+                            <h3
+                                class="font-label-mono text-label-mono border-b border-primary pb-1 mb-4 uppercase font-bold">
+                                Professional Experience</h3>
+                            <div class="space-y-6">
+                                <div>
+                                    <div class="flex justify-between items-baseline">
+                                        <h4 class="font-body-lg font-bold">Software Development Intern</h4>
+                                        <span class="font-label-mono text-[12px] text-on-surface-variant">Feb — May
+                                            2026</span>
+                                    </div>
+                                    <p class="font-body-md text-secondary font-medium">Make Technology Inc. (Makati
+                                        City, Metro Manila)</p>
+                                    <ul
+                                        class="list-disc list-inside mt-2 text-on-surface-variant font-body-md space-y-1 text-[13px]">
+                                        <li>Developed responsive web applications using Next.js, React.js, and Tailwind
+                                            CSS, improving user engagement by 15%.</li>
+                                        <li>Optimized database queries in MongoDB and PostgreSQL, reducing query
+                                            response time by 20%, and managed database schemas and migrations using
+                                            Prisma ORM.</li>
+                                        <li>Gained hands-on experience with AI Build Workflows and agentic development
+                                            patterns, including designing Skills and Agents for task automation, and
+                                            integrating LLM-powered features into production-grade applications.</li>
+                                        <li>Collaborated with a team of 4 including PMs, POs, Developers, and QA,
+                                            implementing RESTful APIs with Node.js and Express.</li>
+                                        <li>Wrote Playwright end-to-end tests and smoke tests to verify critical user
+                                            flows before each deployment.</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-label-mono text-label-mono border-b border-primary pb-1 mb-4 uppercase font-bold">
+                                Selected Projects</h3>
+                            <div class="space-y-4 font-body-md text-[13px]">
+                                <div>
+                                    <p class="font-bold">Opero — Agentic Business Operations Platform (June 2026)</p>
+                                    <p class="text-on-surface-variant">Built a multi-tenant, AI-native platform solo in
+                                        28 days, centralising proposals, project tracking, meeting intelligence, and
+                                        SOPs into a single AI-powered workspace using Next.js 16, React 19, TypeScript,
+                                        Tailwind v4, TanStack Query, Auth.js v5, and Claude API.</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold">Systematic Class Scheduling System (Sept 2024 – May 2025)</p>
+                                    <p class="text-on-surface-variant">Developed a web-based automated class timetabling
+                                        system that assigns faculty, classrooms, days, and time slots to course sections
+                                        while satisfying complex constraints using Google OR-Tools CP-SAT, Spring Boot,
+                                        MySQL, and Spring Security.</p>
+                                </div>
+                                <div>
+                                    <p class="font-bold">OpenTrack – Vehicle Management System (Aug 2024 – Dec 2024)</p>
+                                    <p class="text-on-surface-variant">Designed a client-server fleet management system
+                                        providing real-time visibility of bus operations, incorporating real-time GPS
+                                        tracking via Geolocation API, Spring Boot, MySQL, Leaflet.js, and Docker.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div>
+                            <h3
+                                class="font-label-mono text-label-mono border-b border-primary pb-1 mb-4 uppercase font-bold">
+                                Certifications &amp; Honors</h3>
+                            <div
+                                class="grid grid-cols-1 sm:grid-cols-2 gap-2 font-label-mono text-[11px] text-on-surface-variant">
+                                <div>• Academic Scholar &amp; Dean's Lister (EAC)</div>
+                                <div>• Next.js SEO Fundamentals (Vercel)</div>
+                                <div>• Next.js App Router Fundamentals (Vercel)</div>
+                                <div>• Introduction to Jira (Simplilearn)</div>
+                                <div>• Introduction to Cybersecurity (Cisco)</div>
+                                <div>• ISC2 Candidate (ISC2)</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Command Palette Terminal -->
+    <div id="terminal-modal"
+        class="fixed inset-0 z-50 overflow-y-auto hidden bg-primary/40 backdrop-blur-sm flex justify-center items-center p-4">
+        <div
+            class="bg-primary text-on-primary w-full max-w-2xl brutalist-border p-6 relative font-label-mono text-label-mono flex flex-col h-[400px]">
+            <div class="flex justify-between items-center border-b border-on-primary/20 pb-2 mb-4">
+                <div class="flex items-center gap-2">
+                    <span class="w-3 h-3 rounded-full bg-red-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-yellow-500"></span>
+                    <span class="w-3 h-3 rounded-full bg-green-500"></span>
+                    <span class="ml-2 text-[11px] opacity-70">jmd-shell v1.0.0</span>
+                </div>
+                <button id="terminal-close-btn" class="text-on-primary/60 hover:text-on-primary p-1">
+                    <span class="material-symbols-outlined text-[18px] block">close</span>
+                </button>
+            </div>
+            <div id="terminal-output" class="flex-grow overflow-y-auto space-y-2 mb-4 pr-2 text-[12px] scrollbar-thin">
+                <div>Welcome to the Justine Mae Daga-ang interactive portfolio shell.</div>
+                <div>Type <span class="text-secondary-fixed">help</span> for a list of available commands.</div>
+                <br>
+            </div>
+            <div class="flex items-center gap-2 border-t border-on-primary/20 pt-2 text-[12px]">
+                <span class="text-secondary-fixed font-bold">visitor@jmd:~$</span>
+                <input type="text" id="terminal-input"
+                    class="flex-grow bg-transparent border-none outline-none text-on-primary caret-secondary-fixed focus:ring-0 p-0 font-label-mono"
+                    autocomplete="off">
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Terminal Trigger Button -->
+    <button id="terminal-trigger-btn"
+        class="fixed bottom-6 right-6 z-40 bg-primary text-on-primary p-3 rounded-full brutalist-border hover:bg-secondary-container hover:text-primary transition-all flex items-center justify-center group shadow-lg"
+        title="Open Developer Terminal (Ctrl+K or `)">
+        <span class="material-symbols-outlined text-[24px]">terminal</span>
+        <span
+            class="max-w-0 overflow-hidden group-hover:max-w-xs transition-all duration-300 ease-in-out font-label-mono text-[11px] uppercase group-hover:ml-2 flex items-center">
+            <span>Shell</span>
+            <span
+                class="hidden md:inline-block font-label-mono text-[8px] opacity-60 ml-2 border border-on-primary/30 px-1 py-0.5 rounded bg-primary/20">Ctrl+K</span>
+        </span>
+    </button>
+
+    <script>
+        // Smooth scroll implementation enhancement
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                }
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (mobileMenu && !mobileMenu.classList.contains('translate-x-full')) {
+                    mobileMenu.classList.add('translate-x-full');
+                }
+            });
+        });
+
+        // Mobile Navigation Controls
+        const menuBtn = document.getElementById('menu-btn');
+        const menuCloseBtn = document.getElementById('menu-close-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (menuBtn && menuCloseBtn && mobileMenu) {
+            menuBtn.addEventListener('click', () => {
+                mobileMenu.classList.remove('translate-x-full');
+            });
+            menuCloseBtn.addEventListener('click', () => {
+                mobileMenu.classList.add('translate-x-full');
+            });
+        }
+
+        // Modal Control Helper
+        function setupModal(triggerIds, modalId, closeId) {
+            const triggers = triggerIds.map(id => document.getElementById(id)).filter(el => el);
+            const modal = document.getElementById(modalId);
+            const closeBtn = document.getElementById(closeId);
+
+            if (!modal) return;
+
+            const openModal = () => {
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+
+                // Focus on terminal input if terminal modal
+                if (modalId === 'terminal-modal') {
+                    const terminalInput = document.getElementById('terminal-input');
+                    if (terminalInput) setTimeout(() => terminalInput.focus(), 100);
+                }
+            };
+
+            const closeModal = () => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            };
+
+            triggers.forEach(trigger => trigger.addEventListener('click', (e) => {
+                e.preventDefault();
+                openModal();
+            }));
+
+            if (closeBtn) {
+                closeBtn.addEventListener('click', closeModal);
+            }
+
+            // Close on backdrop click
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) {
+                    closeModal();
+                }
+            });
+        }
+
+        // Initialize Modals
+        setupModal(['resume-btn', 'resume-btn-mobile'], 'resume-modal', 'resume-close-btn');
+        setupModal(['contact-btn'], 'contact-modal', 'contact-close-btn');
+        setupModal(['terminal-trigger-btn'], 'terminal-modal', 'terminal-close-btn');
+
+        // Close any open modal with Escape key
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                document.querySelectorAll('.fixed:not(.hidden)').forEach(modal => {
+                    if (modal.id !== 'mobile-menu') {
+                        modal.classList.add('hidden');
+                        document.body.style.overflow = '';
+                    }
+                });
+            }
+            // Ctrl + K or Backtick/Tilde opens terminal
+            if ((e.ctrlKey && e.key.toLowerCase() === 'k') || e.key === '`') {
+                e.preventDefault();
+                const terminalModal = document.getElementById('terminal-modal');
+                if (terminalModal) {
+                    if (terminalModal.classList.contains('hidden')) {
+                        terminalModal.classList.remove('hidden');
+                        document.body.style.overflow = 'hidden';
+                        const terminalInput = document.getElementById('terminal-input');
+                        if (terminalInput) setTimeout(() => terminalInput.focus(), 100);
+                    } else {
+                        terminalModal.classList.add('hidden');
+                        document.body.style.overflow = '';
+                    }
+                }
+            }
+        });
+
+        // Contact Form Submission Sequence Simulation
+        const contactForm = document.getElementById('contact-form');
+        const contactStatus = document.getElementById('contact-status');
+
+        if (contactForm && contactStatus) {
+            contactForm.addEventListener('submit', function (e) {
+                e.preventDefault();
+
+                // Extract inputs
+                const name = document.getElementById('contact-name').value;
+                const email = document.getElementById('contact-email').value;
+                const subject = document.getElementById('contact-subject').value;
+                const message = document.getElementById('contact-message').value;
+
+                // Hide form and show terminal logs
+                contactForm.classList.add('hidden');
+                contactStatus.classList.remove('hidden');
+                contactStatus.innerHTML = '';
+
+                const logs = [
+                    `Initializing secure socket connection...`,
+                    `Handshake sequence verified: SMTP/TLS protocol`,
+                    `Packaging payload data: Name="${name}", Subject="${subject}"`,
+                    `Encrypting message packets...`,
+                    `Relaying data to secure endpoint: dagaangjustinemae06@gmail.com`,
+                    `[INFO] Packet dispatch successfully acknowledged.`,
+                    `Transmission SUCCESS.`,
+                    `Thank you, ${name}. Your message has been sent successfully!`
+                ];
+
+                let logIndex = 0;
+                function addNextLog() {
+                    if (logIndex < logs.length) {
+                        const entry = document.createElement('div');
+                        entry.className = logIndex === logs.length - 1
+                            ? 'text-secondary-fixed font-bold mt-2'
+                            : 'opacity-80';
+                        entry.textContent = `> ${logs[logIndex]}`;
+                        contactStatus.appendChild(entry);
+                        contactStatus.scrollTop = contactStatus.scrollHeight;
+                        logIndex++;
+                        setTimeout(addNextLog, 300 + Math.random() * 300);
+                    } else {
+                        // Close modal and reset form after 3 seconds
+                        setTimeout(() => {
+                            document.getElementById('contact-modal').classList.add('hidden');
+                            document.body.style.overflow = '';
+                            // Reset
+                            contactForm.reset();
+                            contactForm.classList.remove('hidden');
+                            contactStatus.classList.add('hidden');
+                            contactStatus.innerHTML = '';
+                        }, 3000);
+                    }
+                }
+                addNextLog();
+            });
+        }
+
+        // Dynamic GitHub Graph with Tooltips
+        const githubGraph = document.getElementById('github-graph');
+        const tooltip = document.getElementById('github-tooltip');
+
+        if (githubGraph && tooltip) {
+            // Start date: 364 days ago (52 weeks)
+            const days = 364;
+            const startDate = new Date();
+            startDate.setDate(startDate.getDate() - days);
+
+            // Grid container starts
+            let currentWeekDiv = null;
+
+            for (let i = 0; i <= days; i++) {
+                // Group by columns of 7 elements (weeks)
+                if (i % 7 === 0) {
+                    currentWeekDiv = document.createElement('div');
+                    currentWeekDiv.className = 'flex flex-col gap-1';
+                    githubGraph.appendChild(currentWeekDiv);
+                }
+
+                const date = new Date(startDate);
+                date.setDate(startDate.getDate() + i);
+
+                // Generate mock contribution counts: weighted towards 0 and smaller values
+                const rand = Math.random();
+                let count = 0;
+                if (rand > 0.5) count = Math.floor(Math.random() * 3) + 1; // 1-3
+                if (rand > 0.8) count = Math.floor(Math.random() * 5) + 4; // 4-8
+                if (rand > 0.95) count = Math.floor(Math.random() * 6) + 9; // 9-14
+
+                // Define opacity classes matching tailwind config secondary-container (#c9f236)
+                let opacity = '0.1';
+                if (count > 0 && count <= 3) opacity = '0.35';
+                else if (count > 3 && count <= 6) opacity = '0.55';
+                else if (count > 6 && count <= 9) opacity = '0.75';
+                else if (count > 9) opacity = '1.0';
+
+                const daySquare = document.createElement('div');
+                daySquare.className = 'w-3 h-3 bg-secondary-container cursor-pointer transition-all duration-100 hover:scale-125';
+                daySquare.style.opacity = opacity;
+
+                // Formatted date string
+                const dateString = date.toLocaleDateString('en-US', {
+                    month: 'short',
+                    day: 'numeric',
+                    year: 'numeric'
+                });
+
+                // Event listeners for tooltips
+                daySquare.addEventListener('mouseover', (e) => {
+                    const countText = count === 0 ? 'No contributions' : `${count} contribution${count > 1 ? 's' : ''}`;
+                    tooltip.textContent = `${countText} on ${dateString}`;
+                    tooltip.classList.remove('hidden');
+
+                    // Position tooltip
+                    const rect = daySquare.getBoundingClientRect();
+                    const tooltipRect = tooltip.getBoundingClientRect();
+                    tooltip.style.left = `${rect.left + window.scrollX - (tooltipRect.width / 2) + 6}px`;
+                    tooltip.style.top = `${rect.top + window.scrollY - tooltipRect.height - 8}px`;
+                });
+
+                daySquare.addEventListener('mouseout', () => {
+                    tooltip.classList.add('hidden');
+                });
+
+                currentWeekDiv.appendChild(daySquare);
+            }
+        }
+
+        // Terminal Command Processing Logic
+        const terminalInput = document.getElementById('terminal-input');
+        const terminalOutput = document.getElementById('terminal-output');
+        const terminalModal = document.getElementById('terminal-modal');
+
+        if (terminalInput && terminalOutput) {
+            terminalInput.addEventListener('keydown', function (e) {
+                if (e.key === 'Enter') {
+                    const commandText = terminalInput.value.trim().toLowerCase();
+                    terminalInput.value = '';
+
+                    // Echo the command
+                    const echo = document.createElement('div');
+                    echo.innerHTML = `<span class="text-secondary-fixed">visitor@jmd:~$</span> ${commandText}`;
+                    terminalOutput.appendChild(echo);
+
+                    // Run command
+                    processTerminalCommand(commandText);
+
+                    // Auto scroll to bottom
+                    setTimeout(() => {
+                        terminalOutput.scrollTop = terminalOutput.scrollHeight;
+                    }, 10);
+                }
+            });
+
+            // Ensure clicking inside terminal focuses the input
+            const terminalBox = terminalOutput.parentElement;
+            if (terminalBox) {
+                terminalBox.addEventListener('click', () => {
+                    terminalInput.focus();
+                });
+            }
+        }
+
+        function processTerminalCommand(cmd) {
+            const outputLine = (text, className = '') => {
+                const line = document.createElement('div');
+                if (className) line.className = className;
+                line.innerHTML = text;
+                terminalOutput.appendChild(line);
+            };
+
+            if (cmd === '') return;
+
+            switch (cmd) {
+                case 'help':
+                    outputLine('Available commands:');
+                    outputLine('  <span class="text-secondary-fixed">about</span>          - Display biographical background information');
+                    outputLine('  <span class="text-secondary-fixed">skills</span>         - List specialized technical skills');
+                    outputLine('  <span class="text-secondary-fixed">projects</span>       - View list of key software projects');
+                    outputLine('  <span class="text-secondary-fixed">education</span>      - Show university degree details');
+                    outputLine('  <span class="text-secondary-fixed">certs</span>          - List professional certifications &amp; honors');
+                    outputLine('  <span class="text-secondary-fixed">contact</span>        - Print email and networking paths');
+                    outputLine('  <span class="text-secondary-fixed">theme</span>          - Cycle theme styles (default, brutalist contrast)');
+                    outputLine('  <span class="text-secondary-fixed">clear</span>          - Clear terminal buffer');
+                    outputLine('  <span class="text-secondary-fixed">exit</span>           - Exit the interactive terminal shell');
+                    break;
+
+                case 'about':
+                    outputLine('BIO INFORMATION:');
+                    outputLine('Justine Mae L. Daga-ang — Software Developer based in Taguig City, Metro Manila, Philippines.');
+                    outputLine('Specializes in designing robust, full-stack web applications and AI-powered platforms.');
+                    outputLine('Experienced in Next.js, React, Node.js, Spring Boot, PostgreSQL, and Prisma.');
+                    break;
+
+                case 'skills':
+                    outputLine('TECHNICAL SKILLS CATEGORIES:');
+                    outputLine('  [Languages]   : C/C++, Python, JavaScript, Java');
+                    outputLine('  [Frameworks]  : React.js, Next.js, Spring Boot');
+                    outputLine('  [Tech Stack]  : PostgreSQL, MS SQL, MySQL, Docker, AWS Services');
+                    outputLine('  [AI/Tools]    : Claude, GitHub Copilot, Cursor, OpenAI Codex, Kiro, Google Stitch, V0');
+                    outputLine('  [Collab]      : Slack, GitHub, JIRA, n8n');
+                    break;
+
+                case 'projects':
+                    outputLine('SELECTED WORKS & GITHUB REPOS:');
+                    outputLine('  1. <span class="font-bold">Opero</span> - Agentic Business Operations Platform (Next.js 16, React 19, TypeScript, Claude API)');
+                    outputLine('  2. <span class="font-bold">My-First-Strapi-Project</span> - Headless CMS &amp; content API backend (Strapi, TypeScript, PostgreSQL)');
+                    outputLine('  3. <span class="font-bold">Systematic Class Scheduling System</span> - Capstone timetabling system (Java, Spring Boot, MySQL)');
+                    outputLine('  4. <span class="font-bold">OpenTrack</span> - Vehicle Management System (Java, Spring Boot, Leaflet.js, Docker)');
+                    outputLine('  5. <span class="font-bold">cinema-booking-system</span> - Spring Boot cinema booking application (HTML, Java, Spring Boot)');
+                    outputLine('  6. <span class="font-bold">otaku-ecommerce</span> - Anime merchandise e-commerce platform (TypeScript, React, Node.js)');
+                    outputLine('  7. <span class="font-bold">nextjs-blog</span> - Personal blogging platform (Next.js, JavaScript, Tailwind)');
+                    break;
+
+                case 'education':
+                    outputLine('EDUCATION DETAILS:');
+                    outputLine('  Degree:   <span class="font-bold">BS in Information Technology</span>');
+                    outputLine('  School:   Emilio Aguinaldo College - Manila');
+                    outputLine('  Period:   Aug 2022 — Jul 2026');
+                    outputLine('  Honors:   Academic Scholar &amp; Dean\'s Lister');
+                    break;
+
+                case 'certs':
+                case 'certifications':
+                    outputLine('CERTIFICATIONS &amp; ACCREDITATIONS:');
+                    outputLine('  • Academic Scholar &amp; Dean\'s Lister (EAC)');
+                    outputLine('  • Vercel: Next.js SEO Fundamentals');
+                    outputLine('  • Vercel: Next.js App Router Fundamentals');
+                    outputLine('  • Simplilearn: Introduction to Jira');
+                    outputLine('  • Cisco: Introduction to Cybersecurity');
+                    outputLine('  • ISC2: Candidate');
+                    break;
+
+                case 'contact':
+                    outputLine('CONTACT / SOCIAL HANDLES:');
+                    outputLine('  Email:    dagaangjustinemae06@gmail.com');
+                    outputLine('  GitHub:   <a href="https://github.com/iiammae" target="_blank" class="underline hover:text-secondary-fixed">@iiammae</a>');
+                    outputLine('  LinkedIn: <a href="https://linkedin.com/in/justine-mae-daga-ang-35b714385" target="_blank" class="underline hover:text-secondary-fixed">Justine Mae Daga-ang</a>');
+                    break;
+
+                case 'clear':
+                    terminalOutput.innerHTML = '';
+                    break;
+
+                case 'exit':
+                    terminalModal.classList.add('hidden');
+                    document.body.style.overflow = '';
+                    break;
+
+                case 'theme':
+                    document.documentElement.classList.toggle('invert');
+                    outputLine('Toggled theme variation.');
+                    break;
+
+                default:
+                    outputLine(`jmd-shell: command not found: <span class="text-red-500">${cmd}</span>. Type <span class="text-secondary-fixed">help</span> for usage options.`);
+            }
+        }
+
+        // Typewriter effect
+        const roles = ["Software Developer", "Full Stack Developer", "AI Integrator", "Problem Solver"];
+        let roleIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+        const typedTextSpan = document.getElementById("typed-text");
+
+        function typeEffect() {
+            if (!typedTextSpan) return;
+            const currentRole = roles[roleIndex];
+            if (isDeleting) {
+                typedTextSpan.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typedTextSpan.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 30 : 80;
+
+            if (!isDeleting && charIndex === currentRole.length) {
+                typeSpeed = 1550; // Hold at full string
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                typeSpeed = 500; // Hold at empty
+            }
+
+            setTimeout(typeEffect, typeSpeed);
+        }
+
+        // Scroll reveal observer
+        const revealElements = document.querySelectorAll('.scroll-reveal');
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                    revealObserver.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1
+        });
+
+        document.addEventListener("DOMContentLoaded", () => {
+            setTimeout(typeEffect, 1000);
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Theme toggle event listeners
+            const themeToggleBtn = document.getElementById('theme-toggle-btn');
+            const themeToggleBtnMobile = document.getElementById('theme-toggle-btn-mobile');
+            const toggleTheme = () => {
+                document.documentElement.classList.toggle('invert');
+            };
+            if (themeToggleBtn) themeToggleBtn.addEventListener('click', toggleTheme);
+            if (themeToggleBtnMobile) themeToggleBtnMobile.addEventListener('click', toggleTheme);
+        });
+
+        function changeCapstoneImage(src, el) {
+            const mainImg = document.getElementById('capstone-main-img');
+            if (mainImg) {
+                mainImg.src = src;
+            }
+            const thumbs = el.parentElement.children;
+            for (let thumb of thumbs) {
+                thumb.classList.remove('opacity-100', 'border-2', 'border-secondary-container');
+                thumb.classList.add('opacity-60', 'border', 'border-primary');
+            }
+            el.classList.remove('opacity-60', 'border', 'border-primary');
+            el.classList.add('opacity-100', 'border-2', 'border-secondary-container');
+        }
+    </script>
+</body>
+
+</html>
